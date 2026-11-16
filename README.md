@@ -15,7 +15,7 @@
 ---
 
 ## 👥 Team
-**Maria Larson** · **Patrick [last name]**
+**Maria Larson** · **Patrick Kohout**
 
 ## 📊 Data
 **Steam Games Dataset**, 124,146 games
