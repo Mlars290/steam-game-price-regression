@@ -21,11 +21,24 @@
 **Steam Games Dataset**, 124,146 games
 🔗 [View on Hugging Face](https://huggingface.co/datasets/FronkonGames/steam-games-dataset)
 
+A cleaned random sample of 3,500 games is in [`data/steam_sample.csv`](data/steam_sample.csv).
+Variable descriptions are in the [data dictionary](data/DATA_DICTIONARY.md).
+To use it, open the CSV in JMP (File > Open).
+
+## 📁 Project Structure
+| Folder | Contents |
+|--------|----------|
+| `data/` | Sample data and data dictionary |
+| `code/` | Python script used to clean and sample the data |
+| `jmp/` | JMP project file |
+| `report/` | Final report (PDF) |
+
 ## 🛠️ Tools
 | Tool | Link |
 |------|------|
 | JMP | [jmp.com](https://www.jmp.com) |
 | Dataset | [Hugging Face](https://huggingface.co/datasets/FronkonGames/steam-games-dataset) |
+| Python | Used to clean and sample the data |
 
 ---
 
