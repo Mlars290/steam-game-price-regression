@@ -9,28 +9,34 @@
   <img src="https://img.shields.io/badge/Course-STAT%20311-blue" alt="Course">
   <img src="https://img.shields.io/badge/Software-JMP-orange" alt="JMP">
   <img src="https://img.shields.io/badge/Data-124%2C146%20games-brightgreen" alt="Data">
-  <img src="https://img.shields.io/badge/Status-In%20progress-yellow" alt="Status">
+  <img src="https://img.shields.io/badge/Status-Final%20submission-brightgreen" alt="Status">
 </p>
 
 ---
 
-## 👥 Team
-**Maria Larson** · **Patrick Kohout**
+## 👤 Author
+**Maria Larson**
+(See the Contribution Statement in Appendix A of the final report.)
 
 ## 📊 Data
 **Steam Games Dataset**, 124,146 games
 🔗 [View on Hugging Face](https://huggingface.co/datasets/FronkonGames/steam-games-dataset)
 
-A cleaned random sample of 3,500 games is in [`data/steam_sample.csv`](data/steam_sample.csv).
+The analysis uses a random sample of 3,500 paid games with a Metacritic score, in [`data/steam_sample_qual.csv`](data/steam_sample_qual.csv). The final model uses 3,425 of these games (games with zero reviews are dropped).
+The full sample before filtering is in [`data/steam_sample.csv`](data/steam_sample.csv).
 Variable descriptions are in the [data dictionary](data/DATA_DICTIONARY.md).
-To use it, open the CSV in JMP (File > Open).
+To use the data, open the CSV in JMP (File > Open).
+
+## 📈 Final Model
+Response: Log(price). 18 predictors (R² = 0.198, adjusted R² = 0.194, n = 3,425).
+Full details are in the report.
 
 ## 📁 Project Structure
 | Folder | Contents |
 |--------|----------|
 | `data/` | Sample data and data dictionary |
 | `code/` | Python script used to clean and sample the data |
-| `jmp/` | JMP project file |
+| `jmp/` | JMP file with the models and diagnostics |
 | `report/` | Final report (PDF) |
 
 ## 🛠️ Tools
